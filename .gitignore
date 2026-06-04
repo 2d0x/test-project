@@ -1,0 +1,145 @@
+# ───── OS ──────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ───── Editors / IDEs ──────────────────────────────────────────────
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+*.swp
+*.swo
+*.swn
+*~
+
+# ───── Logs ────────────────────────────────────────────────────────
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ───── Env / secrets ───────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+.envrc
+*.pem
+*.key
+*.cert
+.secrets/
+cookie.txt
+cookies.txt
+
+# ───── Node / JS ───────────────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+.yarn/cache
+.yarn/install-state.gz
+.yarn/build-state
+.yarn/unplugged
+.pnpm-store/
+.npm/
+
+# ───── Build outputs ───────────────────────────────────────────────
+dist/
+build/
+out/
+.next/
+.nuxt/
+.svelte-kit/
+.astro/
+.turbo/
+.cache/
+.parcel-cache/
+.vercel/
+.netlify/
+storybook-static/
+
+# ───── Testing / coverage ──────────────────────────────────────────
+coverage/
+*.lcov
+.nyc_output/
+.jest-cache/
+.vitest/
+test-results/
+playwright-report/
+playwright/.cache/
+
+# ───── TypeScript ──────────────────────────────────────────────────
+*.tsbuildinfo
+.tsbuildinfo
+
+# ───── Python ──────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+.eggs/
+develop-eggs/
+.installed.cfg
+.pytest_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+.hypothesis/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Python venvs
+.venv/
+venv/
+env/
+ENV/
+
+# uv
+.uv/
+uv.lock
+
+# ───── Docker ──────────────────────────────────────────────────────
+docker-compose.override.yml
+.docker/
+
+# ───── Databases / migrations local artifacts ──────────────────────
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# ───── Misc ────────────────────────────────────────────────────────
+tmp/
+temp/
+.tmp/
+*.bak
+*.tmp
+*.orig
+.history/
+.scratch/
+.local/
+
+# ───── Claude Code local-only ──────────────────────────────────────
+.claude/settings.local.json
+.claude/cache/
+.claude/.tmp/
