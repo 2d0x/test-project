@@ -143,3 +143,6 @@ temp/
 .claude/settings.local.json
 .claude/cache/
 .claude/.tmp/
+
+# ───── App config dirs (local only) ────────────────────────────────
+.obsidian/
